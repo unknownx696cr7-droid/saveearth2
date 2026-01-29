@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>You Saved the Earth!</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(#7CFC98, #2ECC71);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    .box {
+      text-align: center;
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      animation: pop 1s ease;
+    }
+
+    h1 {
+      color: #2E7D32;
+      font-size: 32px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    .tree {
+      font-size: 80px;
+      animation: bounce 1.5s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+
+    @keyframes pop {
+      from { transform: scale(0); }
+      to { transform: scale(1); }
+    }
+
+    .confetti {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: red;
+      animation: fall 3s infinite;
+    }
+
+    @keyframes fall {
+      from { top: -10px; }
+      to { top: 110%; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <div class="tree">🌳</div>
+    <h1>Congratulations!</h1>
+    <p>You planted a tree 🌍<br>
+       You helped save the Earth 💚</p>
+  </div>
+
+  <!-- Confetti -->
+  <div class="confetti" style="left:10%;"></div>
+  <div class="confetti" style="left:30%; background:yellow;"></div>
+  <div class="confetti" style="left:50%; background:blue;"></div>
+  <div class="confetti" style="left:70%; background:pink;"></div>
+  <div class="confetti" style="left:90%; background:orange;"></div>
+
+</body>
+</html>
